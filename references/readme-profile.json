@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 252｜Healing Sticker: strips a photo down to one memorable subject and redraws it as a small, rounded, soft kawaii journal sticker — a simplified, gently childlike or personified character with a soft expression that is still recognisably the original, hand-drawn lines with pauses and slight wobble, a few tiny stars, flowers or doodle marks, a light pastel palette of cream, cherry-blossom pink, misty blue, mint, butter yellow and soft coral taken from the photo, lots of calm white space and a few small handwritten journal-style words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-252 or asks for cute kawaii sticker, Japanese stationery or cozy journal doodle illustration from a photo.",
-  "short_description": "治愈贴纸：把照片主体收成圆润柔软的手帐贴纸，四周是低刺激的留白",
+  "short_description": "粉腮小笑脸·拟人化手绘·文具盒内盖：把照片主体收成圆润柔软的手帐贴纸，四周是低刺激的留白",
   "zh-CN": {
-    "name": "治愈贴纸",
+    "name": "粉腮小笑脸·拟人化手绘·文具盒内盖",
+    "old_name": "治愈贴纸",
+    "open": "杯子、面包和旧闹钟，进画里都长出笑脸和粉腮红。旁边添几句暖棕手写字，像在冲你笑。",
+    "points": [
+      {
+        "title": "硬面包长出了小圆手",
+        "text": "切片全麦面包那张，外皮的麦粒还在，正面却抹淡了一块，画上笑脸、腮红和两只小圆手。桌上的碎屑也换成了饱满的麦粒。又干又硬的一条面包，看着像刚睡醒的胖团子。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "短线把旧闹钟叫响了",
+        "text": "双铃闹钟那张，铃铛边的短线跟小太阳共用了浅黄色。左侧小手旁勾着弯弧。闹钟明明停在纸上，就凭这几道线，铃声还在响，手也在晃。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "先留住原物外形，再叠上笑脸和粉腮红。轮廓还在，不会变成套模板的公仔。画多肉也能用，给花盆加张笑脸，叶边飘上小星星就行。",
+    "trick_prompt": "淡彩铅手绘，保留原物外形，叠上笑脸和粉腮红；线条留手工停顿，旁配小星星、短线、暖棕手写句和奶白留白。",
+    "when": "拍外形好认的物件、食物或宠物时用：热饮、面包、闹钟、小猫。",
     "tagline": "把照片里的主体收成一枚圆润柔软的手帐小贴纸，四周是安静的留白。",
     "look": "照片被删到只剩一个最值得记住的主体，概括成圆润、柔软、亲切的小角色或小符号：可以稍微幼态、拟人一点，带一个柔和的表情，但还认得出原来是什么。线条是手绘的，留着停顿和小偏差；周围可以点几颗小星星、小花或简单涂鸦，但不堆。颜色从照片里取最暖、最亲切的几种，改成奶油白、樱花粉、雾蓝、薄荷绿、奶油黄、柔珊瑚这样明亮柔软的粉彩。主体不占满，像手帐里贴着的一个小片刻，旁边有一两句手写感的小字。",
     "traits": ["治愈贴纸", "圆润角色", "手帐", "低刺激", "极端留白", "日系文具"],

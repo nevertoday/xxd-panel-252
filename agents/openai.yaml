@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 252"
-  short_description: "治愈贴纸：把照片主体收成圆润柔软的手帐贴纸，四周是低刺激的留白"
+  short_description: "粉腮小笑脸·拟人化手绘·文具盒内盖：把照片主体收成圆润柔软的手帐贴纸，四周是低刺激的留白"
   default_prompt: "Use $xxd-panel-252 to turn my photo into Healing Sticker artwork."
