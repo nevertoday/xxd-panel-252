@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 252｜Healing Sticker: strips a photo down to one memorable subject and redraws it as a small, rounded, soft kawaii journal sticker — a simplified, gently childlike or personified character with a soft expression that is still recognisably the original, hand-drawn lines with pauses and slight wobble, a few tiny stars, flowers or doodle marks, a light pastel palette of cream, cherry-blossom pink, misty blue, mint, butter yellow and soft coral taken from the photo, lots of calm white space and a few small handwritten journal-style words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-252 or asks for cute kawaii sticker, Japanese stationery or cozy journal doodle illustration from a photo.",
+  "skill_description": "XXD Panel 252｜Rosy-Cheeked Smiles · Personified Sketches · Pencil-Case Lid: strips a photo down to one memorable subject and redraws it as a small, rounded, soft kawaii journal sticker — a simplified, gently childlike or personified character with a soft expression that is still recognisably the original, hand-drawn lines with pauses and slight wobble, a few tiny stars, flowers or doodle marks, a light pastel palette of cream, cherry-blossom pink, misty blue, mint, butter yellow and soft coral taken from the photo, lots of calm white space and a few small handwritten journal-style words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-252 or asks for cute kawaii sticker, Japanese stationery or cozy journal doodle illustration from a photo. Formerly Healing Sticker.",
   "short_description": "粉腮小笑脸·拟人化手绘·文具盒内盖：把照片主体收成圆润柔软的手帐贴纸，四周是低刺激的留白",
   "zh-CN": {
     "name": "粉腮小笑脸·拟人化手绘·文具盒内盖",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Healing Sticker",
+    "name": "Rosy-Cheeked Smiles · Personified Sketches · Pencil-Case Lid",
+    "old_name": "Healing Sticker",
+    "open": "Cups, bread and old alarm clocks all grow smiling faces and rosy cheeks when they enter the picture. A few warm brown handwritten words nearby make them look as if they're smiling at you.",
+    "points": [
+      {
+        "title": "The hard loaf gets little round hands",
+        "text": "In the sliced wholemeal bread image, the grains are still visible in the crust, while a patch on the front has been faded back, then painted with a smiling face, rosy cheeks and two little round hands. The crumbs on the table have turned into plump grains, too. That dry, hard loaf now looks like a chubby little dumpling just waking up.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "Short lines wake the old alarm clock",
+        "text": "In the twin-bell alarm clock image, the short lines around the bells share the sun's pale yellow. A curved line sits beside the little hand on the left. The clock sits still on the page, but those few strokes keep the bell ringing and the little hand waving.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "Keep the original object's shape, then layer on a smiling face and rosy cheeks. The outline stays recognisable, so it won't look like a cookie-cutter cartoon mascot. You can use this for succulents, too: give the pot a smiling face and let little stars float by the leaf edges.",
+    "trick_prompt": "A hand-drawn illustration in lightly applied coloured pencil, keeping the original object's shape and layering on a smiling face and rosy cheeks; leave little pauses in the hand-drawn lines, with small stars, short lines, a warm brown handwritten phrase and creamy-white space nearby.",
+    "when": "Use this for recognisable objects, food or pets: a hot drink, bread, an alarm clock or a kitten.",
     "tagline": "Turns the subject of your photo into one small, rounded, soft journal sticker inside quiet white space.",
     "look": "The photo is pared down to its single most memorable subject, simplified into a rounded, soft, friendly little character or symbol: it may be a little childlike or personified, with a gentle expression, yet still recognisable as what it was. The lines are hand-drawn, keeping their pauses and small wobbles; a few tiny stars, flowers or simple doodles can sit nearby, never piled up. The warmest, friendliest colours in the photo become bright, soft pastels such as cream, cherry-blossom pink, misty blue, mint, butter yellow and soft coral. The subject does not fill the frame; it is like one small moment stuck into a journal, with a line or two of small handwritten-style words.",
     "traits": ["Healing sticker", "Rounded character", "Journal", "Low stimulation", "Extreme white space", "Japanese stationery"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "癒やしステッカー",
-    "tagline": "写真の主役を、丸くてやわらかな手帳用の小さなステッカーにします。まわりは静かな余白です。",
+    "name": "ピンクほっぺの笑顔・手描きの擬人化・筆箱の内ぶた",
+    "old_name": "癒やしステッカー",
+    "open": "カップ、パン、古い目覚まし時計。絵の中では、どれも笑顔とピンクのほっぺがついています。そばに暖かみのある茶色の手書き文字を添えると、こちらに笑いかけているようです。",
+    "points": [
+      {
+        "title": "硬いパンに小さな丸い手",
+        "text": "スライスした全粒粉パンの絵では、皮の麦粒を残しながら、正面の一部を淡くして、笑顔とほっぺ、2つの小さな丸い手を描いています。テーブルのパンくずも、ふっくらした麦粒に変わっています。乾いて硬そうなパンが、寝起きのぽっちゃりした団子みたいに見えます。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "短い線で古い時計が鳴りだす",
+        "text": "ベルが2つ付いた目覚まし時計の絵では、ベルのそばの短い線と小さな太陽に、同じ淡い黄色が使われています。左側の小さな手のそばには、弧を描く線もあります。紙の上で止まっている時計なのに、この数本の線だけでベルが鳴り、手も揺れているように感じます。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "まず元のものの形を残し、その上に笑顔とピンクのほっぺを重ねます。輪郭が残るので、テンプレートどおりのキャラクターにはなりません。多肉植物にも使えます。鉢に笑顔をつけ、葉の端に小さな星を浮かべるだけです。",
+    "trick_prompt": "淡い色合いの色鉛筆で描いた手描き、元のものの形を残し、笑顔とピンクのほっぺを重ねる；線には手描きならではの途切れを残し、そばに小さな星、短い線、暖かい茶色の手書きの文、ミルク色の余白。",
+    "when": "形を見分けやすい物や食べ物、ペットを撮るときに。温かい飲み物、パン、目覚まし時計、子猫など。",
+    "tagline": "写真の中の主役を、丸くてやわらかな手帳用の小さなステッカー1枚に仕立て、まわりに静かな余白を残します。",
     "look": "写真をいちばん記憶に残る主役一つだけに絞り、丸くやわらかで親しみやすい小さなキャラクターや記号にまとめます。少し幼くしたり擬人化したりして、やさしい表情をつけてもかまいませんが、もとが何かはちゃんとわかります。線は手描きで、ためらいや小さなずれが残ります。まわりに小さな星や花、簡単な落書きを少し添えても、積み重ねはしません。写真のいちばん温かく親しみのある色を、生成り、桜色、霧のような青、ミントグリーン、クリームイエロー、やわらかなコーラルといった明るくやさしいパステルに変えます。主役は画面いっぱいにはせず、手帳に貼った小さなひとときのように置き、手書き風の小さな言葉を一、二行添えます。",
-    "traits": ["癒やしステッカー", "丸いキャラクター", "手帳", "刺激の少なさ", "極端な余白", "日本の文具"],
+    "traits": ["癒やし系ステッカー", "丸みのあるキャラクター", "手帳", "低刺激", "極端な余白", "日本の文房具"],
     "good": [
       "何の動物かすぐわかる小さな動物やペット：猫、コーギー、アヒル、うさぎ",
       "そばにいてほっとする日用品：ホットココア、多肉植物の鉢、パン、傘",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "힐링 스티커",
-    "tagline": "사진 속 주인공을 둥글고 말랑한 다이어리용 작은 스티커로 바꿉니다. 둘레는 조용한 여백입니다.",
+    "name": "발그레한 웃는 얼굴 · 의인화 손그림 · 필통 뚜껑 안쪽",
+    "old_name": "힐링 스티커",
+    "open": "컵, 빵, 오래된 알람시계는 그림 속에서 모두 웃는 얼굴에 분홍 볼을 달고 있어요. 곁에 따뜻한 갈색 손글씨를 몇 줄 더하니, 보는 사람을 향해 웃는 것 같아요.",
+    "points": [
+      {
+        "title": "딱딱한 빵에 동그란 손이 달렸어요",
+        "text": "얇게 썬 통밀빵 그림에서는 껍질에 박힌 밀알이 그대로 보여요. 빵 앞면 한 부분은 색을 옅게 빼고 웃는 얼굴과 발그레한 볼, 동그란 작은 손 두 개를 그렸어요. 탁자 위 부스러기도 통통한 밀알로 바뀌었어요. 퍽퍽하고 딱딱한 빵 한 덩이가 막 잠에서 깬 통통한 찐빵처럼 보여요.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "짧은 선이 오래된 알람시계를 울려요",
+        "text": "벨이 두 개 달린 알람시계 그림에서는 벨 옆의 짧은 선과 작은 해가 같은 연노란색으로 그려져 있어요. 왼쪽 작은 손 옆에는 굽은 선이 그어져 있어요. 알람시계는 분명 종이 위에 그려져 있지만, 몇 줄의 선만으로도 종소리가 계속 울리고 손도 흔들리는 것 같아요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "먼저 원래 물건의 모양을 살리고, 그 위에 웃는 얼굴과 분홍 볼을 더해요. 윤곽이 남아 있어야 틀에 찍어 낸 듯한 인형처럼 보이지 않아요. 다육식물을 그릴 때도 쓸 수 있어요. 화분에 웃는 얼굴을 그리고 잎 가장자리에 작은 별을 띄우면 돼요.",
+    "trick_prompt": "연한 색연필로 그린 담채 손그림, 원래 물건의 모양을 살리고 웃는 얼굴과 분홍 볼을 더하기; 손으로 그린 선의 끊김과 흔들림을 남기고, 곁에 작은 별과 짧은 선, 따뜻한 갈색 손글씨 문장, 우윳빛 여백 배치.",
+    "when": "형태만 봐도 알아보기 쉬운 물건이나 음식, 반려동물을 찍을 때 써요. 따뜻한 음료, 빵, 알람시계, 아기 고양이처럼요.",
+    "tagline": "사진 속 대상을 둥글고 부드러운 다이어리 스티커 하나로 담고, 둘레는 고요한 여백으로 남겨요.",
     "look": "사진을 가장 기억에 남는 주인공 하나로 줄여, 둥글고 말랑하고 친근한 작은 캐릭터나 기호로 정리합니다. 조금 어려 보이게 하거나 의인화해 부드러운 표정을 넣어도 되지만, 원래 무엇이었는지는 알아볼 수 있습니다. 선은 손그림으로, 머뭇거림과 작은 어긋남이 남습니다. 주변에 작은 별이나 꽃, 간단한 낙서를 몇 개 둘 수 있지만 쌓아 올리지는 않습니다. 사진에서 가장 따뜻하고 다정한 색을 크림색, 벚꽃 분홍, 안개 낀 파랑, 민트, 크림 노랑, 부드러운 코랄 같은 밝고 순한 파스텔로 바꿉니다. 주인공은 화면을 채우지 않고 다이어리에 붙인 작은 한순간처럼 놓이며, 손글씨 느낌의 짧은 글을 한두 줄 곁들입니다.",
-    "traits": ["힐링 스티커", "둥근 캐릭터", "다이어리", "낮은 자극", "극단적 여백", "일본 문구"],
+    "traits": ["마음을 편안하게 하는 스티커", "둥근 캐릭터", "다이어리", "자극이 적은", "극단적인 여백", "일본 문구"],
     "good": [
       "무엇인지 바로 알아보는 작은 동물이나 반려동물: 고양이, 코기, 오리, 토끼",
       "곁에 있으면 위로가 되는 일상 물건: 핫초코 한 잔, 다육이 화분, 빵, 우산",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "ملصق السكينة",
-    "tagline": "يحوّل عنصر صورتك إلى ملصق صغير مستدير ناعم لدفتر اليوميات، وسط فراغ أبيض هادئ.",
+    "name": "ابتسامة وخدود وردية · رسم يدوي مؤنسن · داخل غطاء علبة الأقلام",
+    "old_name": "ملصق السكينة",
+    "open": "الكوب والخبز والمنبّه القديم، لكلٍّ منها وجه مبتسم وخدود وردية في الرسم. وبجوارها بضع كلمات مكتوبة يدوياً بالبني الدافئ، كأنها تبتسم لك.",
+    "points": [
+      {
+        "title": "للخبز القاسي يدان مستديرتان صغيرتان",
+        "text": "في صورة خبز القمح الكامل المقطّع، ما زالت حبوب القمح ظاهرة على القشرة، لكن خُفّف لون جزء من واجهته ورُسمت عليه ابتسامة وخدود وردية ويدان صغيرتان مستديرتان. وصار الفتات على الطاولة يبدو كحبوب قمح ممتلئة. ويبدو رغيف الخبز الجاف القاسي كأنه كتلة مستديرة ممتلئة استيقظت للتو.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "الخطوط القصيرة توقظ المنبّه القديم",
+        "text": "في صورة المنبّه ذي الجرسين، تشترك الخطوط القصيرة عند حافتي الجرسين مع الشمس الصغيرة في اللون الأصفر الفاتح. وبجوار اليد الصغيرة على اليسار خط مرسوم على شكل قوس. المنبّه ساكن على الورق، لكن هذه الخطوط القليلة توحي بأن رنينه ما زال يتردد وأن يده تلوّح.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "احتفظ أولاً بشكل الشيء الأصلي، ثم أضف إليه ابتسامة وخدّين ورديين. ما دام محيطه باقياً، فلن يتحول إلى دمية جاهزة من قالب. ويمكن تطبيق ذلك على رسم نبات عصاري أيضاً: أضف ابتسامة إلى الأصيص، ودع نجوماً صغيرة تتطاير عند أطراف الأوراق.",
+    "trick_prompt": "رسم يدوي بأقلام تلوين خشبية بألوان خفيفة، مع الحفاظ على شكل الشيء الأصلي وإضافة ابتسامة وخدّين ورديين؛ خطوط مرسومة بلمسات يدوية متقطعة، وبجوارها نجوم صغيرة وخطوط قصيرة وعبارة مكتوبة يدوياً بالبني الدافئ ومساحات فارغة بلون أبيض كريمي.",
+    "when": "يُستخدم عند تصوير أشياء أو أطعمة أو حيوانات أليفة يسهل تمييز شكلها: مشروب ساخن، خبز، منبّه، قطة صغيرة.",
+    "tagline": "يحوّل العنصر في الصورة إلى ملصق صغير مستدير وناعم لدفتر اليوميات، تحيط به مساحة بيضاء واسعة وهادئة.",
     "look": "تُختزل الصورة إلى أكثر عنصر فيها يستحق التذكّر، ويُبسَّط إلى شخصية صغيرة أو رمز مستدير ناعم وودود: قد يبدو طفولياً قليلاً أو مُؤنسَناً بتعبير لطيف، لكنه يبقى معروفاً لما كان عليه. الخطوط مرسومة باليد تحتفظ بتوقفاتها وارتعاشاتها الصغيرة، ويمكن أن تجاورها نجمات أو زهور صغيرة أو خربشات بسيطة دون تكديس. تتحول أدفأ ألوان الصورة وألطفها إلى باستيل مشرق ناعم مثل الكريمي ووردي زهر الكرز والأزرق الضبابي والنعناعي وأصفر الزبدة والمرجاني الناعم. لا يملأ العنصر الإطار، بل يبدو كلحظة صغيرة ملصقة في دفتر يوميات، ومعه سطر أو سطران بكلمات صغيرة تشبه خط اليد.",
-    "traits": ["ملصق السكينة", "شخصية مستديرة", "دفتر يوميات", "إثارة منخفضة", "فراغ أبيض شديد", "قرطاسية يابانية"],
+    "traits": ["ملصق باعث على الراحة", "شخصية مستديرة", "دفتر يوميات", "هادئ بصرياً", "مساحة بيضاء شاسعة", "قرطاسية يابانية"],
     "good": [
       "حيوانات صغيرة أو أليفة واضحة الهوية: قطة، كلب كورجي، بطة، أرنب",
       "أغراض يومية تبعث على الطمأنينة: كوب كاكاو ساخن، أصيص نبات عصاري، كعكة خبز، مظلة",

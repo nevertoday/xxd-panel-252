@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 252｜Healing Sticker
+# XXD Panel 252｜Rosy-Cheeked Smiles · Personified Sketches · Pencil-Case Lid
 
 **Turns the subject of your photo into one small, rounded, soft journal sticker inside quiet white space.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Cups, bread and old alarm clocks all grow smiling faces and rosy cheeks when they enter the picture. A few warm brown handwritten words nearby make them look as if they're smiling at you.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="The hard loaf gets little round hands"><br><strong>The hard loaf gets little round hands</strong><br>In the sliced wholemeal bread image, the grains are still visible in the crust, while a patch on the front has been faded back, then painted with a smiling face, rosy cheeks and two little round hands. The crumbs on the table have turned into plump grains, too. That dry, hard loaf now looks like a chubby little dumpling just waking up.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Short lines wake the old alarm clock"><br><strong>Short lines wake the old alarm clock</strong><br>In the twin-bell alarm clock image, the short lines around the bells share the sun's pale yellow. A curved line sits beside the little hand on the left. The clock sits still on the page, but those few strokes keep the bell ringing and the little hand waving.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Keep the original object's shape, then layer on a smiling face and rosy cheeks. The outline stays recognisable, so it won't look like a cookie-cutter cartoon mascot. You can use this for succulents, too: give the pot a smiling face and let little stars float by the leaf edges.
+
+Copy this line:
+
+> A hand-drawn illustration in lightly applied coloured pencil, keeping the original object's shape and layering on a smiling face and rosy cheeks; leave little pauses in the hand-drawn lines, with small stars, short lines, a warm brown handwritten phrase and creamy-white space nearby.
+
+**When to use it:** Use this for recognisable objects, food or pets: a hot drink, bread, an alarm clock or a kitten.
+
+**Formerly:** Healing Sticker<br>**Keywords:** Healing sticker · Rounded character · Journal · Low stimulation · Extreme white space · Japanese stationery
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 252 prompt.
 
-- **What it looks like:** The photo is pared down to its single most memorable subject, simplified into a rounded, soft, friendly little character or symbol: it may be a little childlike or personified, with a gentle expression, yet still recognisable as what it was. The lines are hand-drawn, keeping their pauses and small wobbles; a few tiny stars, flowers or simple doodles can sit nearby, never piled up. The warmest, friendliest colours in the photo become bright, soft pastels such as cream, cherry-blossom pink, misty blue, mint, butter yellow and soft coral. The subject does not fill the frame; it is like one small moment stuck into a journal, with a line or two of small handwritten-style words.
-- **Keywords:** Healing sticker · Rounded character · Journal · Low stimulation · Extreme white space · Japanese stationery
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
